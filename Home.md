@@ -15,3 +15,6 @@ Polices : Titre : manuscripte
 ***couleurs :
 rouge vampire : CMJN : C0 M100 J82 N48
 encarts texte : blue gray libreoffice
+
+
+Production des PDF SDEN : algo de compression jpeg avec qualité basse mais pas minimale
