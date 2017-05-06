@@ -1,4 +1,4 @@
-* progrès sur l'algo de compression, les versions SDEN reprennent et sont moins lourdes et plus jolies qu'avant.
+* progrès sur l'algo de compression, il n'y a plus de versions spécifiques pour le SDEN : tous les pdf sont maintenant comprimés mais sont plus beaux qu'avec l'ancien algo qui pixellisait trop.
 
 * pénétrations des armes lourdes de tir et de corps à corps revues
 
