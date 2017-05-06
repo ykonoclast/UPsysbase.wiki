@@ -1,5 +1,7 @@
 Notes de présentation :
 
+Compression : JPEG qualité basse
+
 ***Tableau
 Bordures : extérieures, séparation entre titre et en-tête puis entre en-têtes et données : large ; autres : étroites
           taille bordures larges : 1.75pts
