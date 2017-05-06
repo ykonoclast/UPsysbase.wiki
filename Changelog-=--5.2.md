@@ -10,5 +10,7 @@
 
 * remise au goût du jour de l'intro datant de 2009 (donc avant même les premiers suppléments...)
 
+* la forme du sous titre est modifié (retour à l'ancien format)
+
 
 
