@@ -28,6 +28,7 @@ Ajout de règle de guérison des points de dégâts non transformés en blessure
 
 Ajout de règle de récupération des commotions
 
+Ajout de fiches de suivi des PJ et de l'avancée du scénar
 
 
 
