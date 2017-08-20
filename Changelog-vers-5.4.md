@@ -10,4 +10,4 @@
 
 * dégâts des armes énergétiques à sélecteurs de tir rehaussés
 
-* écran refait
+* écran refait et ajouté en annexe au livre de base en plus des fiches de suivi
