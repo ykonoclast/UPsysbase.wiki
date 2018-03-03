@@ -1,0 +1,2 @@
+* ajout d'une petite règle sur les rangs des armes
+* ajout de nouvelles modifications des armes (forge de haut niveau ou magie) issues de 7th Sea
