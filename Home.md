@@ -1,6 +1,6 @@
 Notes de présentation :
 
-Compression : JPEG qualité basse
+Compression : JPEG qualité basse (tester moyenne si ça passe sur le sden)
 
 ***Tableau
 Bordures : extérieures, séparation entre titre et en-tête puis entre en-têtes et données : large ; autres : étroites
