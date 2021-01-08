@@ -1,6 +1,6 @@
 
 
-Compression : JPEG qualité basse (tester moyenne si ça passe sur le sden)
+Compression : JPEG qualité high semble donner taille acceptable
 
 ***Tableau Bordures : extérieures, séparation entre titre et en-tête puis entre en-têtes et données : large ; autres : étroites taille bordures larges : 1.75pts taille bordures étroites : 1pt
 
