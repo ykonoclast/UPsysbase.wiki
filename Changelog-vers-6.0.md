@@ -1,3 +1,19 @@
+Ajouts lors de la finalisation :
+* Nouvelles corrections de coquilles
+
+* Option "jouer la prudence" (score auto de 5*dés gardés)
+
+* clarifications (force d'âme, parades)
+
+* renommage : entraînements et compétences de combat deviennent entraînements et compétences d'élite
+
+* l'inconscience devient l'incapacité : la différence est faible mais un personnage à terre suite à des blessures n'est pas forcément inconscient et peut désormais parler.
+
+* ajout des règles de tir à répétition et de tir ajusté
+
+* ajout des règles de vieillissement
+
+Présent en alpha :
 * Ajout petite règle de mode
 
 * Ajout règles de voyage (rythme et faim)
@@ -18,6 +34,6 @@
 
 * modification de l'apprentissage de grand maître pour permettre le domaine à 6 aussi
 
-* la parade a pour ND le jet d'attaque désormais, pas l'inverse.
+* la parade a pour ND le jet d'attaque désormais, pas l'inverse. C'est cohérent avec la règle des jets en opposition.
 
 * nombreuses corrections de coquilles
