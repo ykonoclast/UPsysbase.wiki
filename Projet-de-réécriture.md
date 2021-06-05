@@ -9,6 +9,7 @@
 * Optimiser les couleurs pour le rendu imprimé (quadrichromie avec conversion des spots en process colors)
 * Production du pdf avec défaut en layout double page left.
 * Attendre passage à Scribus 1.6 (ou du moins une version peu avant) afin de partir sur de bonnes bases niveau fonctionnalités et format de fichier.
+* Mieux exploiter la grille (la faire plus petite pour gérer plus finement l'écart entre marges et texte) et la baseline grid (https://wiki.scribus.net/canvas/Baseline_Grid_Explained)
 
 # Mise en page
 * Utiliser des marges comme le LdB Cthulhu 30. Identifier les éléments sceondaires qui gagneraient à y être placés (une grande partie des encadrés actuels y seraient mieux à leur place, genre les tableaux pour la génération dynamique de PNJ). Parcourir les différents chapitres de livre pour plus d'idées et d'exemples. De telles marges devraient être d'une couleur très pâle (sans doute un gris bleu ou un saumon) pour ne pas jurer avec les décorations des coins de page (Et avec une très légère ombre portée sur leur bord intérieur). Ou alors utiliser un simple séparateur (éventuellement un peu ombré aussi) si impossible à faire cohabiter avec les décorations de bord de page.
