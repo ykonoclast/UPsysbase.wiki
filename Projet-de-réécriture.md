@@ -4,6 +4,10 @@
 * Embarquer toutes les polices
 * Revenir au fichier unique contenant les quatre livres
 * Limiter les DPI à 150 pour tout
+* Compression jpg avec qualité maximale (l'algo n'est utilisé que pour unifier les frames, c'est déjà un gros gain en espace).
+* Cropper hors outil pour éviter d'embarquer trop d'images non-affichées.
+* Optimiser les couleurs pour le rendu imprimé (quadrichromie avec conversion des spots en process colors)
+* Production du pdf avec défaut en layout double page left.
 * Attendre passage à Scribus 1.6 (ou du moins une version peu avant) afin de partir sur de bonnes bases niveau fonctionnalités et format de fichier.
 
 # Mise en page
