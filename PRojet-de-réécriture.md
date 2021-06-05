@@ -2,6 +2,7 @@
 * Noter et standardiser les éléments chiffrés pour assurer la réutilisation (notamment taille des lignes des tables et autres)
 * Bien générer le dernier standard de pdf disponible
 * Embarquer toutes les polices
+* Revenir au fichier unique contenant les quatre livres
 * Limiter les DPI à 150 pour tout
 * Attendre passage à Scribus 1.6 (ou du moins une version peu avant) afin de partir sur de bonnes bases niveau fonctionnalités et format de fichier.
 
@@ -18,8 +19,23 @@
 * Abaisser considérablement les tailles de police pour se ramener aux standards de l'édition pro (comparer avec Cthulhu qui est un modèle du genre et a des tables avec une police minuscule mais pourtant très lisibles dans ses marges).
 * Titres de section/développements en Optima, corps de texte en Linux Libertine Display o
 * Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela.
-* Puces : systématiser l'emploi du caractère de puce (même si item derrière) et utiliser du gras si item.
+* Puces : systématiser l'emploi du caractère de puce (même si item derrière) et utiliser du gras si item. Seul exception : le style puce employé comme énumération de caracs (poisons par exemple).
 
+# Changements de structure
+* Table des matières : revenir au plan par section (y compris si il faut plusieurs pages), donner une vraie existence au livre IV "annexes".
+* Intro : ajouter tout un préambule insistant sur le fait que le UP!System ne donne pas dans l'amateurisme : quinze ans de travail, caractère collectif et sérieux du système (avec les stats). Préciser les conditions de réalisation (relectures collectives, inputs communautaire même si limité) et mieux en présenter les critères éditoriaux (mieux s'adresser au nouveau venu, lui indiquer ce qu'il peut attendre, "si vous aimez cela alors...") tout en expliquant mieux le positionnement du document (dichotomie règles de base génériques avec suppléments instanciant à un jeu, lister les suppléments actuels pour exemple). Ajouter ensuite (**IMPORTANT**) un plan du livre (indiquant notamment que le chapitre découverte peut être sauté et précisant que le livre I constitue les "vraies règles" mais que les livre II et III sont juste des options et peuvent être sautéés, préciser que lesdites options peuvent très bien être écrasées par un supplément) détaillant les chapitres. L'idée est de beaucoup mieux guider le nouvel arrivant en général plutôt que de lui balancer le doc à la gueule d'un bloc.
+* Chapitre I : découverte : S'inspirer du chapitre équivalent de 7th Sea (sauter un peu le détail des combats mais parler _un peu_ des jauges) pour décrire vite fait les caracs et les bases absolues du système de jeu. Y ajouter une illustration de feuille perso de Cnaeus et employer des morceaux de celle-ci dans les exemples des chapitres suivants.
+* Chapitre II : Caractéristiques : y rappatrier la liste des domaines/compétences, présenter mieux les jauges (pour la manière dont on les calcule) mais ne pas parler de comment elles se remplissent/vident : on garde cela pour plus tard. Passer un peu plus de temps pour bien tout décrire (utiliser les marges, cf Cthulhu).
+* Chapitre III : système de base : y rappatrier les morceaux des règles spéciales qui auraient toujours du s'y trouver.
+* Chapitre IV : Combat : y rajouter les morceaux du livre III (armes à feu modernes  etc.) qui devraient s'y trouver, préciser plus des choses qui sont actuellement juste sous-entendues dans les marges (comme les grenades, ou une brève note sur les effets des armures renvoyant au chapitre équipement). En extraire les blessures (dans le chapitre sur la santé, on s'arrête ici aux points de dégât)
+* Chapitre V : Santé : (s'insprirer de Cthulhu 30, rendre le texte moins télégraphique et prendre la place et la structure pour bien dire les choses) là on y aborde notamment le remplissage/vidage des jauges. Y aborder l'aggravation séparément de la guérison (hémorrhagie liée au combat). Penser aux séquelles et aux conséquences de la localisation des dégâts. Ajouter aussi les règles de santé, récupération de fatigue et faim.
+* Chapitre VI : création et évolution du personnage (dont avantages)
+* Chapitre VII : entraînements d'élite
+* Chapitre VIII : règles spéciales
+* Chapitre IX : équipement
+* Interlude : la conception du système.
+Puis livres II, III et IV
+ 
 # Changements de fond
 * Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
 
