@@ -20,7 +20,7 @@
 # Polices et effets de texte
 * Éventuellement moderniser le titre en conservant le "UP!" en Palatino mais en y adjoignant un "System" en Jost. Améliorer le contour (trait plus épais, _très léger_ ombrage).
 * Reprendre la police du titre du document pour les titres en haut de page : le Cardinal Alternate est un peu trop funky
-* Titres de sections/développement ainsi qu'italiques devraient être de couleur (une très sombre pour ne pas trop jurer, vert si les marges sont gris-bleu, rouge si elles sont saumon).
+* Titres de sections/développement ainsi qu'italiques devraient être de couleur (une très sombre pour ne pas trop jurer, vert si les marges sont gris-bleu, rouge si elles sont saumon). Penser aux ombrages pour les titres.
 * Abaisser considérablement les tailles de police pour se ramener aux standards de l'édition pro (comparer avec Cthulhu qui est un modèle du genre et a des tables avec une police minuscule mais pourtant très lisibles dans ses marges).
 * Titres de section/développements en Optima, corps de texte en Linux Libertine Display o
 * Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela.
