@@ -1,3 +1,29 @@
+# Technique
+* Noter et standardiser les éléments chiffrés pour assurer la réutilisation (notamment taille des lignes des tables et autres)
+* Bien générer le dernier standard de pdf disponible
+* Embarquer toutes les polices
+* Limiter les DPI à 150 pour tout
+* Attendre passage à Scribus 1.6 (ou du moins une version peu avant) afin de partir sur de bonnes bases niveau fonctionnalités et format de fichier.
+
 # Mise en page
-* Utiliser des marges comme le LdB Cthulhu 30.
+* Utiliser des marges comme le LdB Cthulhu 30. Identifier les éléments sceondaires qui gagneraient à y être placés (une grande partie des encadrés actuels y seraient mieux à leur place, genre les tableaux pour la génération dynamique de PNJ). Parcourir les différents chapitres de livre pour plus d'idées et d'exemples. De telles marges devraient être d'une couleur très pâle (sans doute un gris bleu ou un saumon) pour ne pas jurer avec les décorations des coins de page (Et avec une très légère ombre portée sur leur bord intérieur). Ou alors utiliser un simple séparateur (éventuellement un peu ombré aussi) si impossible à faire cohabiter avec les décorations de bord de page.
+* Certaines pages n'auront pas les marges : notamment les longues énumérations (entraînements par exemple).
 * Tables plus dépouillées, suivant les exemples de Butterick dans Practical Typography (attention aux alignements des nombres)
+* Mieux habiller les pages d'illustrations inter-chapitres : mieux mettre en valeur le titre (beaucoup plus gros, éventuellement colorer) et mettre un habillage sur les bords (genre au moins un recatangle, peut être semi-transparent, sur le bord extérieur, peut être avec le titre inclus dedans en vertical)
+
+# Polices et effets de texte
+* Éventuellement moderniser le titre en conservant le "UP!" en Palatino mais en y adjoignant un "System" en Jost. Améliorer le contour (trait plus épais, _très léger_ ombrage).
+* Reprendre la police du titre du document pour les titres en haut de page : le Cardinal Alternate est un peu trop funky
+* Titres de sections/développement ainsi qu'italiques devraient être de couleur (une très sombre pour ne pas trop jurer, vert si les marges sont gris-bleu, rouge si elles sont saumon).
+* Abaisser considérablement les tailles de police pour se ramener aux standards de l'édition pro (comparer avec Cthulhu qui est un modèle du genre et a des tables avec une police minuscule mais pourtant très lisibles dans ses marges).
+* Titres de section/développements en Optima, corps de texte en Linux Libertine Display o
+* Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela.
+* Puces : systématiser l'emploi du caractère de puce (même si item derrière) et utiliser du gras si item.
+
+# Changements de fond
+* Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
+
+
+
+
+
