@@ -9,7 +9,7 @@
 # Mise en page
 * Utiliser des marges comme le LdB Cthulhu 30. Identifier les éléments sceondaires qui gagneraient à y être placés (une grande partie des encadrés actuels y seraient mieux à leur place, genre les tableaux pour la génération dynamique de PNJ). Parcourir les différents chapitres de livre pour plus d'idées et d'exemples. De telles marges devraient être d'une couleur très pâle (sans doute un gris bleu ou un saumon) pour ne pas jurer avec les décorations des coins de page (Et avec une très légère ombre portée sur leur bord intérieur). Ou alors utiliser un simple séparateur (éventuellement un peu ombré aussi) si impossible à faire cohabiter avec les décorations de bord de page.
 * Certaines pages n'auront pas les marges : notamment les longues énumérations (entraînements par exemple).
-* Tables plus dépouillées, suivant les exemples de Butterick dans Practical Typography (attention aux alignements des nombres)
+* Tables plus dépouillées, suivant les exemples de Butterick dans Practical Typography (attention aux alignements des nombres), d'ailleurs il faudrait vraiment refaire les tables des armes, c'est toujours aussi urgent qu'il ya dix ans, il est temps d'arrêter de botter en touche : tout foutre dans la colonne "note" n'est pas un vrai palliatif au fait qu'il manque vraiment des colonnes.
 * Mieux habiller les pages d'illustrations inter-chapitres : mieux mettre en valeur le titre (beaucoup plus gros, éventuellement colorer) et mettre un habillage sur les bords (genre au moins un recatangle, peut être semi-transparent, sur le bord extérieur, peut être avec le titre inclus dedans en vertical)
 
 # Polices et effets de texte
@@ -37,7 +37,10 @@
 Puis livres II, III et IV
  
 # Changements de fond
+## (peu nombreux : on est sur la refonte de la forme du doc)
 * Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
+* Revoir les portées des armes pour jouer sur leur précision réelle (plus courte pour les pistolets)
+* Revoir plus finement les modificateurs d'intiative
 
 
 
