@@ -39,8 +39,8 @@ Puis livres II, III et IV
 # Changements de fond
 ## (peu nombreux : on est sur la refonte de la forme du doc)
 * Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
-* Revoir les portées des armes pour jouer sur leur précision réelle (plus courte pour les pistolets)
-* Revoir plus finement les modificateurs d'intiative
+* Revoir les modificateurs au tir, peut être quelque chose à faire pour gérer l'imprécision intrinsèque de certaines armes.
+* Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire que ce soit des multiples de 5)
 
 
 
