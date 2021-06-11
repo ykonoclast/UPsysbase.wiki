@@ -2,7 +2,7 @@
 
 * Compression : JPEG qualité maximale semble donner taille acceptable si limite à 150DPI des images
 
-***Tableau Bordures : extérieures, séparation entre titre et en-tête puis entre en-têtes et données : large ; autres : étroites taille bordures larges : 1.75pts taille bordures étroites : 1pt
+* Tableau Bordures : extérieures, séparation entre titre et en-tête puis entre en-têtes et données : large ; autres : étroites taille bordures larges : 1.75pts taille bordures étroites : 1pt
 
 * encarts textes 2mm de marge sur les bords
 
