@@ -12,20 +12,20 @@
 * Mieux exploiter la grille (la faire plus petite, genre 3maj/0.5min pour avoir pile 7 gros carreaux en largeur A4) pour gérer plus finement l'écart entre marges et texte) et la baseline grid (https://wiki.scribus.net/canvas/Baseline_Grid_Explained)
 
 # Mise en page
-* Utiliser des marges comme le LdB Cthulhu 30. Identifier les éléments sceondaires qui gagneraient à y être placés (une grande partie des encadrés actuels y seraient mieux à leur place, genre les tableaux pour la génération dynamique de PNJ). Parcourir les différents chapitres de livre pour plus d'idées et d'exemples. De telles marges devraient être d'une couleur très pâle (sans doute un gris bleu, un saumon ou un jaune mais très pâle, sinon recours au classique gris 10% ou alors trouver moyen d'avoir de la transparence sur la couleur mais pas le texte) pour ne pas jurer avec les décorations des coins de page (Et avec une très légère ombre portée sur leur bord intérieur). Ou alors utiliser un simple séparateur (éventuellement un peu ombré aussi) si impossible à faire cohabiter avec les décorations de bord de page.
-* diminuer l'écart entre déco de coin et bord de page (1cm max) et ajuster la marge générale du document en fonction pour augmenter l'espace disponible
-* Certaines pages n'auront pas les marges : notamment les longues énumérations (entraînements par exemple).
+* Utiliser des marges enrichies comme le LdB Cthulhu 30. Identifier les éléments sceondaires qui gagneraient à y être placés (une grande partie des encadrés actuels y seraient mieux à leur place, genre les tableaux pour la génération dynamique de PNJ). Parcourir les différents chapitres de livre pour plus d'idées et d'exemples. Utiliser un simple séparateur (éventuellement un peu ombré) pour cohabiter avec les décorations de bord de page.
+* diminuer l'écart entre déco de coin et bord de page (1cm max) et ajuster la vraie marge générale du document en fonction pour augmenter l'espace disponible sur la page
+* Certaines pages n'auront pas les marges enrichies : notamment les longues énumérations (entraînements par exemple).
 * Tables plus dépouillées, suivant les exemples de Butterick dans Practical Typography (attention aux alignements des nombres), peut être employer les nouvelles fonctionnalités de Scribus plutôt que d'importer du vectoriel bien lourd. D'ailleurs il faudrait vraiment refaire les tables des armes, c'est toujours aussi urgent qu'il ya dix ans, il est temps d'arrêter de botter en touche : tout foutre dans la colonne "note" n'est pas un vrai palliatif au fait qu'il manque vraiment des colonnes.
 * Mieux habiller les pages d'illustrations inter-chapitres : mieux mettre en valeur le titre (beaucoup plus gros, éventuellement colorer) et mettre un habillage sur les bords (genre au moins un recatangle, peut être semi-transparent, sur le bord extérieur, peut être avec le titre inclus dedans en vertical)
 
 # Polices et effets de texte
 * Éventuellement moderniser le titre en conservant le "UP!" en Palatino mais en y adjoignant un "System" en Jost. Améliorer le contour (trait plus épais, _très léger_ ombrage).
 * Reprendre la police du titre du document pour les titres en haut de page : le Cardinal Alternate est un peu trop funky
-* Titres de sections/développement ainsi qu'italiques devraient être de couleur (une très sombre pour ne pas trop jurer, vert si les marges sont gris-bleu, rouge si elles sont saumon). Penser aux ombrages pour les titres.
+* Titres de sections/développement ainsi qu'italiques devraient être de couleur (probablement un jaune d'or très sombre pour ne pas jurer trop, voir le style de pavillon noir). Penser aux ombrages pour les titres.
 * Abaisser considérablement les tailles de police pour se ramener aux standards de l'édition pro (comparer avec Cthulhu qui est un modèle du genre et a des tables avec une police minuscule mais pourtant très lisibles dans ses marges).
-* Titres de section/développements en Optima, corps de texte en Linux Libertine Display o
-* Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela.
-* Puces : systématiser l'emploi du caractère de puce (même si item derrière) et utiliser du gras si item. Seul exception : le style puce employé comme énumération de caracs (poisons par exemple).
+* Titres de section/développements en Optima (tenter? Sinon autre chose, l'idée est d'aller vers un look sobre mais élégant avec un aspect générique, Optima semble remplir le contrat), corps de texte en Linux Libertine Display o
+* Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique devra être de qualité sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela (ou au pire IBM Plex, mais ça ne semble pas pertinent).
+* Puces : systématiser l'emploi du caractère de puce (même si item derrière) et utiliser du gras si item. Seule exception : le style puce employé comme énumération de caracs (poisons par exemple).
 
 # Changements de structure
 * Table des matières : revenir au plan par section (y compris si il faut plusieurs pages), donner une vraie existence au livre IV "annexes".
