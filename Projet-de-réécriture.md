@@ -34,12 +34,12 @@
 * Chapitre I : découverte : S'inspirer du chapitre équivalent de 7th Sea (sauter un peu le détail des combats mais parler _un peu_ des jauges) pour décrire vite fait les caracs et les bases absolues du système de jeu. Y ajouter une illustration de feuille perso de Cnaeus et employer des morceaux de celle-ci dans les exemples des chapitres suivants.
 * Chapitre II : Caractéristiques : y rappatrier la liste des domaines/compétences, présenter mieux les jauges (pour la manière dont on les calcule) mais ne pas parler de comment elles se remplissent/vident : on garde cela pour plus tard. Passer un peu plus de temps pour bien tout décrire (utiliser les marges, cf Cthulhu).
 * Chapitre III : système de base : y rappatrier les morceaux des règles spéciales qui auraient toujours du s'y trouver.
-* Chapitre IV : Combat : y rajouter les morceaux du livre III (armes à feu modernes  etc.) qui devraient s'y trouver, préciser plus des choses qui sont actuellement juste sous-entendues dans les marges (comme les grenades, ou une brève note sur les effets des armures renvoyant au chapitre équipement). En extraire les blessures (dans le chapitre sur la santé, on s'arrête ici aux points de dégât)
+* Chapitre IV : Combat : y rajouter les morceaux du livre III (armes à feu modernes  etc.) qui devraient s'y trouver, préciser plus des choses qui sont actuellement juste sous-entendues dans les marges (comme les grenades, ou une brève note sur les effets des armures renvoyant au chapitre équipement). En extraire les blessures (dans le chapitre sur la santé, on s'arrête ici aux points de dégât).
 * Chapitre V : Santé : (s'insprirer de Cthulhu 30, rendre le texte moins télégraphique et prendre la place et la structure pour bien dire les choses) là on y aborde notamment le remplissage/vidage des jauges. Y aborder l'aggravation séparément de la guérison (hémorrhagie liée au combat). Penser aux séquelles et aux conséquences de la localisation des dégâts. Ajouter aussi les règles de récupération de fatigue et faim (en marge pour cette dernière?).
 * Chapitre VI : création et évolution du personnage (dont avantages)
 * Chapitre VII : entraînements d'élite
 * Chapitre VIII : règles spéciales
-* Chapitre IX : équipement
+* Chapitre IX : équipement : ajouter des éléments de la partie SF (notamment ce que signifie «perce-armure» pour les flèches bodkin)
 * Interlude : la conception du système.
 Puis livres II, III et IV
  
