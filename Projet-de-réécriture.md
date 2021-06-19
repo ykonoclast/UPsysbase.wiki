@@ -21,8 +21,9 @@
 # Polices et effets de texte
 * Éventuellement moderniser le titre en conservant le "UP!" en Palatino mais en y adjoignant un "System" en Jost. Améliorer le contour (trait plus épais, _très léger_ ombrage).
 * Reprendre la police du titre du document pour les titres en haut de page : le Cardinal Alternate est un peu trop funky
-* PAreil pour les numéros de page : quelque chose de moins funky et moins gros serait très bien, mieux le positionner aussi (il semble actuellement écrasé par les colonnes de texte).
-* Titres de sections/développement ainsi qu'italiques devraient être de couleur (probablement un jaune d'or très sombre pour ne pas jurer trop, voir le style de pavillon noir, genre yellow3 de LibreOffice5.2), en Biolinum **smallcaps** (tenter? Sinon autre chose, l'idée est d'aller vers un look sobre mais élégant avec un aspect générique, a priori le gras ne convient pas) ne pas oublier les ombrages (léger, imiter LibreOffice).
+* Pareil pour les numéros de page : quelque chose de moins funky et moins gros serait très bien, mieux le positionner aussi (il semble actuellement écrasé par les colonnes de texte).
+* Italiques devraient être de couleur (probablement un jaune d'or très sombre pour ne pas jurer trop, voir le style de pavillon noir, genre yellow3 de LibreOffice5.2).
+* Titres de sections/développement en Biolinum **smallcaps** (tenter? Sinon autre chose, l'idée est d'aller vers un look sobre mais élégant avec un aspect générique, a priori le gras ne convient pas) ne pas oublier les ombrages (léger, imiter LibreOffice), section en couleur (idem italique) et développement noir.
 * Abaisser considérablement les tailles de police pour se ramener aux standards de l'édition pro (comparer avec Cthulhu qui est un modèle du genre et a des tables avec une police minuscule mais pourtant très lisibles dans ses marges).
 * Corps de texte en Linux Libertine Display o
 * Définir un style de _petit texte_ : utilisé pour les exemples (en italique), les marges, les puces et les longues énumérations. Son italique devra être de qualité sera colorée et il pourra avoir un gras pour les items des puces au lieu de recourir à l'italique. Employer Linux Biolinum pour cela (ou au pire IBM Plex, mais ça ne semble pas pertinent).
