@@ -37,7 +37,7 @@
 * Chapitre III : système de base : y rappatrier les morceaux des règles spéciales qui auraient toujours du s'y trouver.
 * Chapitre IV : Combat : y rajouter les morceaux du livre III (armes à feu modernes  etc.) qui devraient s'y trouver, préciser plus des choses qui sont actuellement juste sous-entendues dans les marges (comme les grenades, ou une brève note sur les effets des armures renvoyant au chapitre équipement). En extraire les blessures (dans le chapitre sur la santé, on s'arrête ici aux points de dégât).
 * Chapitre V : Santé : (s'insprirer de Cthulhu 30, rendre le texte moins télégraphique et prendre la place et la structure pour bien dire les choses) là on y aborde notamment le remplissage/vidage des jauges. Y aborder l'aggravation séparément de la guérison (hémorrhagie liée au combat). Penser aux séquelles et aux conséquences de la localisation des dégâts. Ajouter aussi les règles de récupération de fatigue et faim (en marge pour cette dernière?). Enfin mettre toutes les règles qui infligent des dégâts (noyade/feu/radiations etc. et peut être génériciser le feu pour faire tous les dégâts physiques comme électricité etc.)
-* Chapitre VI : création et évolution du personnage (dont avantages)
+* Chapitre VI : création et évolution du personnage (dont avantages), déplacer la linguistique ici.
 * Chapitre VII : entraînements d'élite
 * Chapitre VIII : règles spéciales
 * Chapitre IX : équipement : ajouter des éléments de la partie SF (notamment ce que signifie «perce-armure» pour les flèches bodkin)
