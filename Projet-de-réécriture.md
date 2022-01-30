@@ -50,6 +50,7 @@ Puis livres II, III et IV
 * Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
 * Revoir les modificateurs au tir, peut être quelque chose à faire pour gérer l'imprécision intrinsèque de certaines armes (cf Cthulhu manuel des armes).
 * Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire que ce soit des multiples de 5)
+* Le domaine arts physiques devient "action" (...et refaire toutes les fiches du coup)
 
 
 
