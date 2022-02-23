@@ -47,7 +47,8 @@ Puis livres II, III et IV
  
 # Changements de fond
 ## (peu nombreux : on est sur la refonte de la forme du doc)
-* Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT.
+* Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT. Jeter un coup d'oeil à UPOlaris pour voir si les radiations y sont et ne devraient pas aussi être mises en conformité (voir aussi pour les poisons et maladies, sur le modèle de ce qui est fait dans Fadings UP).
+* Rappatrier les règles d'étude d'ouvrages de Cthulhu dans les règles de base et les génériciser (étude de labo aussi, d'expérience etc.). Placer dans CthulhUP juste comment utiliser ces règles avec les caracs des ouvrages du mythe.
 * Revoir les modificateurs au tir, peut être quelque chose à faire pour gérer l'imprécision intrinsèque de certaines armes (cf Cthulhu manuel des armes).
 * Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire que ce soit des multiples de 5)
 * Le domaine arts physiques devient "action" (...et refaire toutes les fiches du coup)
