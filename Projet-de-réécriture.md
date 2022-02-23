@@ -19,6 +19,7 @@
 * Mieux habiller les pages d'illustrations inter-chapitres : mieux mettre en valeur le titre (beaucoup plus gros, éventuellement colorer) et mettre un habillage sur les bords (genre au moins un recatangle, peut être semi-transparent, sur le bord extérieur, peut être avec le titre inclus dedans en vertical)
 
 # Polices et effets de texte
+* Attention, utiliser un vrai style de corps de texte afin de ne pas avoir l'offset dans le style par défaut
 * Éventuellement moderniser le titre en conservant le "UP!" en Palatino mais en y adjoignant un "System" en Jost. Améliorer le contour (trait plus épais, _très léger_ ombrage).
 * Reprendre la police du titre du document pour les titres en haut de page : le Cardinal Alternate est un peu trop funky
 * Pareil pour les numéros de page : quelque chose de moins funky et moins gros serait très bien, mieux le positionner aussi (il semble actuellement écrasé par les colonnes de texte).
