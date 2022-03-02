@@ -36,6 +36,7 @@
 Ajouter encadré sur les compromis
 Ajouter un court guide indiquant les différences avec le UP!Lite (en renvoyant éventuellement vers une annexe)
 Ajouter une note sur la présente édition "consolidée" et l'ancienneté du système malgré la numérotation 1.0 (6 éditions précédentes).
+Dans le plan parler du côté didactique : carcas sans création etc.
 * Sommaire : penser au poulpe
 * Chapitre I : découverte : S'inspirer du chapitre équivalent de 7th Sea (sauter un peu le détail des combats mais parler _un peu_ des jauges) pour décrire vite fait les caracs et les bases absolues du système de jeu. Y ajouter une illustration de feuille perso de Cnaeus et employer des morceaux de celle-ci dans les exemples des chapitres suivants.
 * Chapitre II : Caractéristiques : y rappatrier la liste des domaines/compétences (penser à des exemples de spécialités, regarder le nWoD pour cela), présenter mieux les jauges mais ne pas parler précisément de comment elles se remplissent/vident : on garde cela pour plus tard (renvoyer explicitement et respectivement aux parties ''santé'' et ''création/progression de personnage'' pour cela). Passer un peu plus de temps pour bien tout décrire (utiliser les marges, cf Cthulhu).
