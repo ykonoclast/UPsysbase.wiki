@@ -47,6 +47,7 @@ PENSER A LA RECUP DE FORCE D'AME.
 * Chapitre VI : création et évolution du personnage (dont avantages, préciser la règle "on achète les règles, on décide du RP"), déplacer la linguistique ici. remttre une couche sur la disposition des jauges (section "construction des jauges")
 * Chapitre VII : entraînements d'élite (car on peut ainsi y indiquer les règles de progression après la création de personnage, et ce sont des espèces d'avantages au fond)
 * Chapitre VIII : règles spéciales : préciser le caractère optionnel, y demeurent génération de PNJ, mode, peur, vieillissement, voyage et combat de masse, on peut y laisser les avantages spéciaux (pour le vieillissement) car cela arrive après la création de perso.
+RETIRE : actions nocturnes
 * Chapitre IX : équipement : ajouter des éléments de la partie SF (notamment ce que signifie «perce-armure» pour les flèches bodkin)
 * Interlude : la conception du système : amender un peu la partie sur le free form en disant qu'il y en a une part (spécialisations, arts & métiers...) et dire encore plus de mal du narrativisme et des jeux à objectifs et systèmes castrateurs.
 Puis livres II, III et IV
