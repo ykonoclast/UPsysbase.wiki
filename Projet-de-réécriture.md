@@ -56,6 +56,7 @@ REPRENDRE NOPTION DE DEGATS EFFECTIS
 Du coup dire que les protections modernes donnent le double de points d'armure face aux armes simples (non perce armure) : c'est équivalent à la partie du tableua considérée.
 Ajouter grenades (dont truc à huile enflamée etc.)
 Attention à faire le tour de la question de la recharge (chaque coup pour armes anciennesm magason pour moderne)
+Armes improvisées?
 * Interlude : la conception du système : amender un peu la partie sur le free form en disant qu'il y en a une part (spécialisations, arts & métiers...) et dire encore plus de mal du narrativisme et des jeux à objectifs et systèmes castrateurs.
 Puis livres II, III et IV
  
