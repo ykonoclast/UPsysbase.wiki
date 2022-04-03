@@ -52,7 +52,7 @@ PENSER A LA RECUP DE FORCE D'AME.
 * Chapitre VII : entraînements d'élite (car on peut ainsi y indiquer les règles de progression après la création de personnage, et ce sont des espèces d'avantages au fond)
 * Chapitre VIII : aventures et campagnes : nouveau nom des règles spéciales y demeurent génération de PNJ, {mode est viré pour prochain supplément}, vieillissement, voyage (penser à reparler du climat) et combat de masse, on peut y laisser les avantages spéciaux (pour le vieillissement) car cela arrive après la création de perso.
 * Chapitre IX : équipement : ajouter des éléments de la partie SF (notamment ce que signifie «perce-armure» pour les flèches bodkin)
-Du coup dire que les protections modernes donnent le double de points d'armure face aux armes non perce armure : c'est équivalent à la partie du tableua considérée.
+Du coup dire que les protections modernes donnent le double de points d'armure face aux armes simples (non perce armure) : c'est équivalent à la partie du tableua considérée.
 * Interlude : la conception du système : amender un peu la partie sur le free form en disant qu'il y en a une part (spécialisations, arts & métiers...) et dire encore plus de mal du narrativisme et des jeux à objectifs et systèmes castrateurs.
 Puis livres II, III et IV
  
