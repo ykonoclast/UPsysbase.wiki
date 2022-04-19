@@ -1,4 +1,4 @@
-Système de points de renommée : accorde rang de prestige tous les 10 points avec effet similaire à ceux de 7th Sea
+Système de points de renommée : accorde rang de prestige tous les 10 points avec effet similaire à ceux de 7th Sea (gens qui viennent et un truc un peu plus limité des dés d'héroisme en bonus aux jets sociaux)
 Peut être utilisé comme XP pour avantages sociaux (auxquels on ajoute les atouts nWoD/Vampire : statut clan/ligue/royaume...)
 
 Citation : donne juste de la renommée
