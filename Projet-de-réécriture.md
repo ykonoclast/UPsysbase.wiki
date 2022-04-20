@@ -52,22 +52,23 @@ REPRENDRE NOPTION DE DEGATS EFFECTIS
 * Chapitre VI : création et évolution du personnage (dont avantages, préciser la règle "on achète les règles, on décide du RP"), déplacer la linguistique ici. remttre une couche sur la disposition des jauges (section "construction des jauges")
 * Chapitre VII : entraînements d'élite (car on peut ainsi y indiquer les règles de progression après la création de personnage, et ce sont des espèces d'avantages au fond)
 * Chapitre VIII : aventures et campagnes : nouveau nom des règles spéciales y demeurent génération de PNJ, {mode est viré pour prochain supplément}, vieillissement, voyage (penser à reparler du climat) et combat de masse, on peut y laisser les avantages spéciaux (pour le vieillissement) car cela arrive après la création de perso.
+Rappatrier les règles d'étude d'ouvrages de Cthulhu dans les règles de base et les génériciser (étude de labo aussi, d'expérience etc.). Placer dans CthulhUP juste comment utiliser ces règles avec les caracs des ouvrages du mythe.
 * Chapitre IX : équipement : ajouter des éléments de la partie SF (notamment ce que signifie «perce-armure» pour les flèches bodkin)
 Du coup dire que les protections modernes donnent le double de points d'armure face aux armes simples (non perce armure) : c'est équivalent à la partie du tableua considérée.
 Ajouter grenades (dont truc à huile enflamée etc.) EN LIMITANT LE NT AUX DEUX VALEURS ANCIENNE ET MODERNE
 Attention à faire le tour de la question de la recharge (chaque coup pour armes anciennesm magason pour moderne)
 Ajouter Armes improvisées
+Revoir les modificateurs au tir, peut être quelque chose à faire pour gérer l'imprécision intrinsèque de certaines armes (cf Cthulhu manuel des armes).
+Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire que ce soit des multiples de 5)
+virer fléau d'arme
 * Interlude : la conception du système : amender un peu la partie sur le free form en disant qu'il y en a une part (spécialisations, arts & métiers...) et dire encore plus de mal du narrativisme et des jeux à objectifs et systèmes castrateurs.
 Puis livres II, III et IV
  
 # Changements de fond
 ## (peu nombreux : on est sur la refonte de la forme du doc)
-* Rappatrier finalement les règles de radiations dans les règles de base, les génériciser (ce pourrait être des dégâts de magie nocive, comme les parchemins noirs de L5R). Replaquer dans Fading's UP une simple adaptation des NT. Jeter un coup d'oeil à UPOlaris pour voir si les radiations y sont et ne devraient pas aussi être mises en conformité (voir aussi pour les poisons et maladies, sur le modèle de ce qui est fait dans Fadings UP).
-* Rappatrier les règles d'étude d'ouvrages de Cthulhu dans les règles de base et les génériciser (étude de labo aussi, d'expérience etc.). Placer dans CthulhUP juste comment utiliser ces règles avec les caracs des ouvrages du mythe.
-* Revoir les modificateurs au tir, peut être quelque chose à faire pour gérer l'imprécision intrinsèque de certaines armes (cf Cthulhu manuel des armes).
-* Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire que ce soit des multiples de 5)
+
 * Le domaine arts physiques devient "action" (...et refaire toutes les fiches du coup)
-* le fléau d'armes est dans les armes contondantes, le replacer dans armes spéciales et y rappatrier le fouet ainsi que d'éventuelles autres armes
+
 
 
 
