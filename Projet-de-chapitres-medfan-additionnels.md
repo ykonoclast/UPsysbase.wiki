@@ -29,3 +29,6 @@ Tout noble non désargenté possède au moins un écuyer/dame de compagnie à so
 Adresser un noble comme "monseigneur" si un de ses suzerains est présent est incorrect (et insulte le suzerain)
 
 Deux piliers de l etiquette sont le fin'amor (avec etapes et... patience) et l'hospitalité: un hôte doit protection aux invités et ceux-ci doivent faire un cadeau du niveau de leur propre statut et doivent accepter une requête du niveau du statut de l'invité (un duc invité chez un chevalier devra lui offrir une épée de haut niveau tech et, par exemple, accepter d'amener dans sa suite la fille de son hôte à sa cour).
+
+
+Ajouter règle de mode supprimée récemment des règles de base
