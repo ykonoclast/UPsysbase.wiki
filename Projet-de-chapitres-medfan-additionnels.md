@@ -32,3 +32,5 @@ Deux piliers de l etiquette sont le fin'amor (avec etapes et... patience) et l'h
 
 
 Ajouter règle de mode supprimée récemment des règles de base
+
+Ajouter les règles d'acquisition de noblesse et de fief de l'OMT
