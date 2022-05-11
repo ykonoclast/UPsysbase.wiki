@@ -63,6 +63,9 @@ Revoir plus finement les modificateurs d'intiative (il n'est plus nécessaire qu
 virer fléau d'arme
 * Interlude : la conception du système : amender un peu la partie sur le free form en disant qu'il y en a une part (spécialisations, arts & métiers...) et dire encore plus de mal du narrativisme et des jeux à objectifs et systèmes castrateurs.
 Puis livres II, III et IV
+Dans les annexes :
+feuille de fief
+feuille de vaisseau
  
 # Changements de fond
 ## (peu nombreux : on est sur la refonte de la forme du doc)
